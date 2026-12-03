@@ -119,16 +119,7 @@ CodeAlpha_CareerMate/
 
 ---
 
-## Application Screenshots
 
-### Home Page
-![CareerMate Home](screenshots/home.png)
-
-### Chatbot Response
-![CareerMate Chat](screenshots/chat.png)
-
-### FAQ Categories
-![CareerMate Categories](screenshots/categories.png)
 
 ---
 
@@ -232,15 +223,4 @@ python -B -m unittest discover -s tests -v
 ## Conclusion
 
 CareerMate demonstrates how a clean, modular Python architecture combining NLTK preprocessing, TF-IDF vectorization, cosine similarity, OOV coverage safeguards, and Streamlit can deliver a practical, maintainable Career & Placement FAQ Chatbot without external AI APIs or heavy infrastructure.
-
-## Application Screenshots
-
-### Home Page
-![CareerMate Home](screenshots/home.png)
-
-### Chatbot Response
-![CareerMate Chat](screenshots/chat.png)
-
-### FAQ Categories
-![CareerMate Categories](screenshots/categories.png)
 
