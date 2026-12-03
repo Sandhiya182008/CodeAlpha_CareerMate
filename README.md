@@ -119,18 +119,7 @@ CodeAlpha_CareerMate/
 
 ---
 
-## Application Screenshots
 
-> Place captured screenshots in the `screenshots/` directory using the paths below to display them on GitHub.
-
-### Home & Welcome Screen
-![CareerMate Home Screen](screenshots/home.png)
-
-### Interactive Chat Conversation
-![CareerMate Chat Interface](screenshots/chat.png)
-
-### Sidebar FAQ Categories Browser
-![CareerMate FAQ Categories](screenshots/categories.png)
 
 ---
 
@@ -222,9 +211,10 @@ python -B -m unittest discover -s tests -v
 
 ---
 
+
 ## Team Members
 
-- **[Sandhiya A]** — Project developer 
+- **Sandhiya A** – Project Developer
 
 *(Developed as part of the CodeAlpha AI Internship.)*
 
@@ -233,3 +223,4 @@ python -B -m unittest discover -s tests -v
 ## Conclusion
 
 CareerMate demonstrates how a clean, modular Python architecture combining NLTK preprocessing, TF-IDF vectorization, cosine similarity, OOV coverage safeguards, and Streamlit can deliver a practical, maintainable Career & Placement FAQ Chatbot without external AI APIs or heavy infrastructure.
+
