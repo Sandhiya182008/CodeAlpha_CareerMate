@@ -224,9 +224,7 @@ python -B -m unittest discover -s tests -v
 
 ## Team Members
 
-- **[Member 1 Name]** — [Assigned Role / Responsibilities Placeholder]
-- **[Member 2 Name]** — [Assigned Role / Responsibilities Placeholder]
-- **[Member 3 Name]** — [Assigned Role / Responsibilities Placeholder]
+- **[Sandhiya A]** — Project developer 
 
 *(Developed as part of the CodeAlpha AI Internship.)*
 
