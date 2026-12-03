@@ -1,0 +1,422 @@
+[
+  {
+    "id": "pp-01",
+    "category": "Placement Preparation",
+    "question": "When should I start preparing for campus placements?",
+    "alternative_questions": [
+      "What is the best time to start placement prep?",
+      "How early should I begin preparing for campus placements?",
+      "Which semester should I start placement preparation?",
+      "When do college students usually start preparing for IT placements?"
+    ],
+    "answer": "Ideally, start building your fundamentals 6 to 12 months before placement drives begin. Use the earlier months to strengthen coding, problem-solving, core subjects, and projects, then shift toward timed mock tests, resume reviews, and interview practice closer to the placement season."
+  },
+  {
+    "id": "pp-02",
+    "category": "Placement Preparation",
+    "question": "How do I prepare for aptitude and logical reasoning rounds?",
+    "alternative_questions": [
+      "How can I crack quantitative aptitude tests in placements?",
+      "What is the best way to practice logical reasoning for IT placements?",
+      "How should beginners prepare for placement aptitude exams?",
+      "Tips to improve speed and accuracy in aptitude rounds"
+    ],
+    "answer": "Focus on core topics such as percentages, ratios, time and work, probability, permutations, number series, and data interpretation. Practice solving questions under a timer daily, review mistakes to identify weak topics, and take full-length mock tests to build speed and accuracy."
+  },
+  {
+    "id": "pp-03",
+    "category": "Placement Preparation",
+    "question": "What topics are commonly tested in online coding assessments?",
+    "alternative_questions": [
+      "Which DSA topics are important for placement coding tests?",
+      "What comes in online coding rounds for IT placements?",
+      "What programming concepts should I study for technical assessments?",
+      "Most important coding topics for campus placement exams"
+    ],
+    "answer": "Online coding assessments for entry-level IT roles commonly test arrays, strings, hashing, recursion, sorting, searching, stacks, queues, linked lists, trees, and basic dynamic programming or greedy problems. Alongside coding, some assessments also include MCQs on SQL, OOP, DBMS, and operating systems."
+  },
+  {
+    "id": "pp-04",
+    "category": "Placement Preparation",
+    "question": "How important is CGPA or academic percentage during placements?",
+    "alternative_questions": [
+      "Does CGPA matter for IT placements?",
+      "Will a low CGPA affect my campus placement chances?",
+      "How much importance do recruiters give to college grades?",
+      "Can strong skills make up for an average CGPA?"
+    ],
+    "answer": "CGPA is often used as an initial eligibility filter for campus drives, so keeping a steady academic record helps you qualify for more opportunities. Once you meet the eligibility cutoff, recruiters typically place much more weight on your problem-solving ability, projects, internships, and interview performance."
+  },
+  {
+    "id": "pp-05",
+    "category": "Placement Preparation",
+    "question": "How should I research a company before applying for its placement drive?",
+    "alternative_questions": [
+      "What should I check about a company before a placement drive?",
+      "How do I study a company profile before an interview?",
+      "How to research an employer before applying for a job?",
+      "What company details matter before sitting for campus placements?"
+    ],
+    "answer": "Read the job description carefully to understand required skills and responsibilities. Visit the company's official website, learn about its main products or services, check recent news or updates, and review the typical selection stages so you can connect your skills and projects to what the role needs."
+  },
+  {
+    "id": "pp-06",
+    "category": "Placement Preparation",
+    "question": "What documents should I keep ready before placement season begins?",
+    "alternative_questions": [
+      "Which certificates and documents are needed for campus placements?",
+      "Placement document checklist for college students",
+      "What files should I prepare before applying for IT jobs?",
+      "Documents required for college placement verification"
+    ],
+    "answer": "Keep updated PDF copies and neat printouts of your resume, semester mark sheets, tenth and twelfth grade certificates, government ID proof, passport-size photographs, internship completion letters, and relevant project or certification documents organized in one folder."
+  },
+  {
+    "id": "pp-07",
+    "category": "Placement Preparation",
+    "question": "How do I stay motivated and handle rejections during placements?",
+    "alternative_questions": [
+      "How to deal with placement rejection?",
+      "I failed several placement rounds, what should I do?",
+      "How can I stay positive during campus placements?",
+      "Tips to recover after getting rejected in an interview"
+    ],
+    "answer": "Rejection is a normal part of job hunting and rarely reflects your long-term potential. After each unsuccessful round, note which questions or topics felt difficult, practice those specific gaps, seek feedback from mentors or peers, and keep applying consistently."
+  },
+  {
+    "id": "int-01",
+    "category": "Internships",
+    "question": "Why are internships valuable for students and freshers?",
+    "alternative_questions": [
+      "How do internships help in getting a full-time job?",
+      "What are the benefits of doing an internship in college?",
+      "Why should students do internships before graduating?",
+      "Are internships important for IT placement preparation?"
+    ],
+    "answer": "Internships give you hands-on exposure to real workflows, team collaboration, deadlines, and production code or tools beyond classroom theory. They also help you discover which roles suit you best and give you concrete work experiences to discuss in placement interviews."
+  },
+  {
+    "id": "int-02",
+    "category": "Internships",
+    "question": "Where and how can beginners find genuine internship opportunities?",
+    "alternative_questions": [
+      "How do college students find internships?",
+      "Best ways to search for beginner IT internships",
+      "Where can freshers apply for legitimate internships?",
+      "How to look for software or AI internships as a student"
+    ],
+    "answer": "Start with your college placement cell, official company career pages, reputable job boards, LinkedIn, and recognized internship programs. You can also connect with alumni, attend hackathons or developer communities, and apply early with a tailored resume and project links."
+  },
+  {
+    "id": "int-03",
+    "category": "Internships",
+    "question": "How can I apply for an internship if I have no prior work experience?",
+    "alternative_questions": [
+      "Can I get an internship as a complete beginner with no experience?",
+      "What should I put on my application if I have never worked before?",
+      "How to land a first internship without past work history?",
+      "Tips for getting your first tech internship as a student"
+    ],
+    "answer": "Recruiters do not expect extensive work history from first-time interns. Highlight personal or academic projects, coursework, coding practice, hackathon participation, and willingness to learn, and show working demos or clean GitHub repositories to prove what you can build."
+  },
+  {
+    "id": "int-04",
+    "category": "Internships",
+    "question": "How do I write a short, effective cold email or message for an internship?",
+    "alternative_questions": [
+      "How to email a recruiter or founder for an internship?",
+      "What should I write in a cold message on LinkedIn for an internship?",
+      "Tips for writing an internship cover letter or outreach email",
+      "How do I approach hiring managers for internship openings?"
+    ],
+    "answer": "Keep your message brief, polite, and specific. Introduce your degree and graduation year, mention why you are interested in that team or product, highlight one or two relevant skills or projects with links, attach your resume as a PDF, and ask politely about internship opportunities."
+  },
+  {
+    "id": "int-05",
+    "category": "Internships",
+    "question": "How can I spot fake internships and avoid placement or internship scams?",
+    "alternative_questions": [
+      "How do I verify if an internship offer is genuine?",
+      "What are red flags of fake internship offers?",
+      "Should I pay a fee for an internship?",
+      "How to stay safe from fraudulent job or internship listings?"
+    ],
+    "answer": "Be cautious of listings that ask for registration fees, deposits, or paid training kits, or that promise guaranteed jobs without any real interview or screening. Always verify the organization's official website, official email domain, LinkedIn presence, and clear role expectations before sharing sensitive personal details."
+  },
+  {
+    "id": "int-06",
+    "category": "Internships",
+    "question": "How can I make the most of an internship once I am selected?",
+    "alternative_questions": [
+      "How should I perform well during my internship?",
+      "Tips for succeeding as an intern in an IT company",
+      "What habits make an intern stand out?",
+      "How can I learn effectively during an internship?"
+    ],
+    "answer": "Understand expectations early, take clear notes, ask thoughtful questions after trying to solve blockers yourself, and communicate progress proactively. Seek feedback regularly, document what you build, and maintain professional relationships with your mentor and teammates."
+  },
+  {
+    "id": "int-07",
+    "category": "Internships",
+    "question": "What should I evaluate before accepting an unpaid or remote internship?",
+    "alternative_questions": [
+      "Is an unpaid internship worth doing for a student?",
+      "Should I accept a remote internship or wait for a paid one?",
+      "Things to check before joining an unpaid internship",
+      "How to decide if an internship offer is worth taking"
+    ],
+    "answer": "Look closely at the learning value: check whether you will receive mentorship, work on real tasks, follow reasonable hours, and gain skills aligned with your career goals. Avoid roles with vague responsibilities or excessive unpaid workload that offer little guidance or skill growth."
+  },
+  {
+    "id": "res-01",
+    "category": "Resume Building",
+    "question": "What is the recommended length and layout for a fresher's resume?",
+    "alternative_questions": [
+      "How many pages should a student resume be?",
+      "What is the best resume format for freshers?",
+      "Should a fresher have a one-page resume?",
+      "How should I design my first tech resume?"
+    ],
+    "answer": "For students and freshers, a clean one-page resume is strongly recommended. Use a simple, consistent font, clear margins, reverse-chronological order for education and experience, and concise bullet points so recruiters can scan your key strengths in seconds."
+  },
+  {
+    "id": "res-02",
+    "category": "Resume Building",
+    "question": "Which sections should every student or fresher include on a resume?",
+    "alternative_questions": [
+      "What are the essential parts of a fresher resume?",
+      "What should I put in my student resume?",
+      "Resume sections needed for IT campus placements",
+      "How should I organize the sections in my resume?"
+    ],
+    "answer": "Include your contact header (name, email, phone, LinkedIn, and GitHub), Education, Technical Skills, Projects, Internships or Experience (if any), and Achievements or Certifications. Keep sections well labeled and prioritize technical skills and projects near the top."
+  },
+  {
+    "id": "res-03",
+    "category": "Resume Building",
+    "question": "How do I make my resume ATS-friendly?",
+    "alternative_questions": [
+      "What is an ATS-friendly resume?",
+      "How do I format my resume for Applicant Tracking Systems?",
+      "How can my resume pass automated resume screening?",
+      "Resume formatting rules for ATS compatibility"
+    ],
+    "answer": "Use a clean single-column layout with standard headings such as Education, Skills, Experience, and Projects. Avoid text inside images, multi-column graphics, or decorative skill bars, match relevant keywords honestly from the job description, and export as a text-selectable PDF."
+  },
+  {
+    "id": "res-04",
+    "category": "Resume Building",
+    "question": "How should I write project descriptions on my resume?",
+    "alternative_questions": [
+      "How do I explain my college projects in a resume?",
+      "Best way to write project bullet points on a resume",
+      "What details should I include for each project on my resume?",
+      "How to showcase personal projects effectively on a CV"
+    ],
+    "answer": "Write two to three focused bullet points per project covering what you built, the tools or technologies used, and the outcome or purpose. Start bullets with strong action verbs such as Built, Designed, or Implemented, and include a live demo or GitHub link if available."
+  },
+  {
+    "id": "res-05",
+    "category": "Resume Building",
+    "question": "What common resume mistakes should beginners avoid?",
+    "alternative_questions": [
+      "What errors ruin a fresher's resume?",
+      "Things I should never do on my resume",
+      "Common CV mistakes made by college students",
+      "How can I avoid mistakes when writing my placement resume?"
+    ],
+    "answer": "Avoid spelling or grammar errors, unprofessional email addresses, generic paragraphs instead of bullet points, listing skills you cannot explain in an interview, and crowding the page with irrelevant hobbies. Always proofread carefully and test links before submitting."
+  },
+  {
+    "id": "res-06",
+    "category": "Resume Building",
+    "question": "Should I include a photo, career objective, or personal details on my resume?",
+    "alternative_questions": [
+      "Do I need to put my photo on a placement resume?",
+      "Should freshers write a career objective on a resume?",
+      "Which personal details should be left off a resume?",
+      "Is it necessary to add full address or date of birth on a CV?"
+    ],
+    "answer": "For most IT roles, skip personal details like date of birth, marital status, full street address, and photos unless an employer explicitly asks for them. A short two-line summary focused on your target role and skills is optional and works better than a generic objective."
+  },
+  {
+    "id": "res-07",
+    "category": "Resume Building",
+    "question": "How should I tailor my resume for different job or internship roles?",
+    "alternative_questions": [
+      "Why should I customize my resume for each job application?",
+      "How do I adapt one resume for software and data roles?",
+      "How to match my resume to a job description?",
+      "Should I use the same resume for every company?"
+    ],
+    "answer": "Review the target job description and highlight the projects, coursework, and technical skills most relevant to that role. Adjust the order of your skills and project bullets so the tools and responsibilities the recruiter cares about most stand out immediately."
+  },
+  {
+    "id": "iv-01",
+    "category": "Interview Preparation",
+    "question": "How should I answer \"Tell me about yourself\" in an interview?",
+    "alternative_questions": [
+      "How do I introduce myself in a placement interview?",
+      "Best way to answer tell me about yourself as a fresher",
+      "How should a student start their self-introduction in an interview?",
+      "Sample structure for answering tell me about yourself"
+    ],
+    "answer": "Keep your introduction to about 60 to 90 seconds using a simple Present-Past-Future structure: share your current degree and core technical focus, mention one or two relevant projects or internships, and explain why you are excited about the role you are interviewing for."
+  },
+  {
+    "id": "iv-02",
+    "category": "Interview Preparation",
+    "question": "What is the STAR method and how do I use it in behavioral interviews?",
+    "alternative_questions": [
+      "How does the STAR technique work in interviews?",
+      "How should I structure answers to behavioral interview questions?",
+      "Explain Situation Task Action Result for job interviews",
+      "How do I answer teamwork or conflict questions using STAR?"
+    ],
+    "answer": "STAR stands for Situation, Task, Action, and Result. To answer behavioral questions clearly, briefly describe the context (Situation), your responsibility (Task), the exact steps you personally took (Action), and the outcome or what you learned (Result)."
+  },
+  {
+    "id": "iv-03",
+    "category": "Interview Preparation",
+    "question": "How should I prepare for a technical interview as a beginner?",
+    "alternative_questions": [
+      "How do I get ready for an IT technical interview?",
+      "What do interviewers ask in fresher technical rounds?",
+      "How should I approach coding questions during a live interview?",
+      "Tips for clearing a software engineering technical interview"
+    ],
+    "answer": "Review your resume thoroughly so you can explain every project, architecture choice, and bug you solved. Practice core programming, data structures, SQL, and CS fundamentals, and during live coding, clarify requirements first, talk through your logic aloud, and test edge cases."
+  },
+  {
+    "id": "iv-04",
+    "category": "Interview Preparation",
+    "question": "What common HR interview questions should I prepare for?",
+    "alternative_questions": [
+      "Which HR questions are asked most often in campus placements?",
+      "How should freshers prepare for HR interview rounds?",
+      "Common behavioral and HR questions for beginners",
+      "What do HR interviewers look for in college students?"
+    ],
+    "answer": "Prepare honest, concise answers for questions about your strengths and weaknesses, why you want to join the company, how you handle teamwork or pressure, your willingness to relocate or learn new tools, and your short-term career goals."
+  },
+  {
+    "id": "iv-05",
+    "category": "Interview Preparation",
+    "question": "What thoughtful questions can I ask the interviewer at the end?",
+    "alternative_questions": [
+      "What should I ask when the interviewer says do you have any questions?",
+      "Good questions for freshers to ask at the end of an interview",
+      "Should I ask questions after a technical or HR interview?",
+      "Smart questions to ask a hiring manager in an interview"
+    ],
+    "answer": "Asking thoughtful questions shows genuine interest. You can ask what a typical week looks like in the role, what skills help new interns or freshers succeed in their first few months, what projects the team is focusing on, or how mentorship works."
+  },
+  {
+    "id": "iv-06",
+    "category": "Interview Preparation",
+    "question": "How do I explain a lack of experience or a low grade honestly in an interview?",
+    "alternative_questions": [
+      "How do I defend a low CGPA during a placement interview?",
+      "What should I say if an interviewer asks why I have no internships?",
+      "How to address weak points or gaps honestly in an interview",
+      "How can a fresher talk about limited experience positively?"
+    ],
+    "answer": "Be brief, honest, and avoid making excuses. Acknowledge the situation calmly, explain what you learned or how you improved afterward, and quickly redirect the conversation to concrete projects, consistent coding practice, or recent skills you have built."
+  },
+  {
+    "id": "iv-07",
+    "category": "Interview Preparation",
+    "question": "What etiquette should I follow for online and in-person interviews?",
+    "alternative_questions": [
+      "How should I behave in a virtual or face-to-face interview?",
+      "Tips for online video interview setup and body language",
+      "Interview dress code and manners for college placements",
+      "How to make a good first impression in an interview"
+    ],
+    "answer": "Dress neatly in formal or business-casual attire, arrive or join 10 minutes early, and keep your phone silenced. For online interviews, test your camera, microphone, and internet beforehand, sit in a quiet, well-lit spot, maintain eye contact with the camera, and listen attentively."
+  },
+  {
+    "id": "tcs-01",
+    "category": "Technical & Career Skills",
+    "question": "Which programming languages and core computer science subjects matter most for tech roles?",
+    "alternative_questions": [
+      "What programming language should I learn first for placements?",
+      "Which core CS subjects are asked in IT interviews?",
+      "Important computer science fundamentals for software jobs",
+      "Should I learn Python, Java, or C++ for campus placements?"
+    ],
+    "answer": "Pick one primary language such as Python, Java, or C++ and learn it deeply for problem-solving and projects. Alongside coding, build solid fundamentals in Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems (SQL), Operating Systems, and Computer Networks."
+  },
+  {
+    "id": "tcs-02",
+    "category": "Technical & Career Skills",
+    "question": "What kind of projects help a student's portfolio stand out to recruiters?",
+    "alternative_questions": [
+      "What projects should I build for my resume and portfolio?",
+      "How do I pick good project ideas for IT placements?",
+      "Do clone projects work or should I build original projects?",
+      "What makes a college coding project impressive to interviewers?"
+    ],
+    "answer": "Projects that solve a clear real-world problem or showcase end-to-end engineering stand out more than copied tutorial apps. Even if you start from a common idea, customize features, handle errors cleanly, write clear documentation, and deploy or test your project thoroughly."
+  },
+  {
+    "id": "tcs-03",
+    "category": "Technical & Career Skills",
+    "question": "Why are Git and GitHub important for career preparation?",
+    "alternative_questions": [
+      "Do recruiters check GitHub profiles for freshers?",
+      "Why should students learn Git version control?",
+      "How does GitHub help in getting an internship or software job?",
+      "What should I put on my GitHub profile before placements?"
+    ],
+    "answer": "Git helps you manage code versions and collaborate safely in teams, while GitHub serves as a public proof of your work. Organized repositories with clear README files, setup instructions, and meaningful commit messages allow recruiters and interviewers to review your coding habits."
+  },
+  {
+    "id": "tcs-04",
+    "category": "Technical & Career Skills",
+    "question": "How can I build a strong LinkedIn profile as a student?",
+    "alternative_questions": [
+      "How should freshers optimize their LinkedIn profile?",
+      "LinkedIn tips for college students looking for internships",
+      "What should I write in my LinkedIn headline and summary?",
+      "How can LinkedIn help me get job or internship opportunities?"
+    ],
+    "answer": "Use a clear headshot, write a specific headline mentioning your degree and target skills, and keep your About section concise. Add your education, technical skills, projects, and GitHub links, and engage respectfully by sharing project learnings or connecting with peers and alumni."
+  },
+  {
+    "id": "tcs-05",
+    "category": "Technical & Career Skills",
+    "question": "What soft skills are most important for internships and full-time roles?",
+    "alternative_questions": [
+      "Which communication and soft skills do IT companies value?",
+      "Why do soft skills matter in technical jobs?",
+      "How can engineering students improve workplace soft skills?",
+      "Non-technical skills needed for career success"
+    ],
+    "answer": "Clear verbal and written communication, active listening, teamwork, time management, adaptability, and openness to feedback are essential in every workplace. Employers value candidates who can explain technical ideas simply and collaborate reliably with others."
+  },
+  {
+    "id": "tcs-06",
+    "category": "Technical & Career Skills",
+    "question": "How can I choose between career paths like web development, data science, or AI?",
+    "alternative_questions": [
+      "How do I decide which IT domain to specialize in?",
+      "Should a beginner choose web development, AI, or data analytics?",
+      "I am confused between different tech career tracks, what should I do?",
+      "How to explore software domains before picking one"
+    ],
+    "answer": "Try building one small hands-on project in two or three areas you find interesting, such as a web app, a data analysis notebook, or a simple NLP tool. Notice which kind of problem-solving you enjoy most, check entry-level role requirements, and focus deeply on one primary track while keeping core CS skills strong."
+  },
+  {
+    "id": "tcs-07",
+    "category": "Technical & Career Skills",
+    "question": "Do online certificates matter more than hands-on projects?",
+    "alternative_questions": [
+      "Are online course certificates enough to get an IT job?",
+      "Do recruiters prefer certifications or real projects?",
+      "How valuable are Coursera or Udemy certificates on a resume?",
+      "Should I spend time collecting certificates or building projects?"
+    ],
+    "answer": "Hands-on projects generally carry more weight because they prove you can apply what you learned to solve problems. Courses and certificates are helpful for structured learning, especially when paired with original projects you can demonstrate and explain confidently in interviews."
+  }
+]
