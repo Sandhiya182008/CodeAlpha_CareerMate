@@ -121,16 +121,14 @@ CodeAlpha_CareerMate/
 
 ## Application Screenshots
 
-> Place captured screenshots in the `screenshots/` directory using the paths below to display them on GitHub.
+### Home Page
+![CareerMate Home](screenshots/home.png)
 
-### Home & Welcome Screen
-![CareerMate Home Screen](screenshots/home.png)
+### Chatbot Response
+![CareerMate Chat](screenshots/chat.png)
 
-### Interactive Chat Conversation
-![CareerMate Chat Interface](screenshots/chat.png)
-
-### Sidebar FAQ Categories Browser
-![CareerMate FAQ Categories](screenshots/categories.png)
+### FAQ Categories
+![CareerMate Categories](screenshots/categories.png)
 
 ---
 
